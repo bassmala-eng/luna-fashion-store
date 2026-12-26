@@ -1,0 +1,151 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+}
+.wrapper {
+  height: 100vh;
+  height: 100dvh;
+  box-sizing: border-box;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 24px;
+  background: radial-gradient(circle at 50% 40%, rgba(139, 26, 58, 0.22), transparent 60%);
+  color: #fff;
+}
+
+.eyebrow {
+  font-size: 12px;
+  letter-spacing: 0.45em;
+  color: #8b1a3a;
+  margin-bottom: 8px;
+}
+
+.code {
+  margin: 0;
+  font-family: 'Times New Roman', serif;
+  font-weight: 400;
+  font-size: clamp(90px, 20vw, 230px);
+  line-height: 1;
+  letter-spacing: 0.04em;
+  color: #fff;
+}
+
+.zero {
+  font-style: italic;
+  color: #8b1a3a;
+}
+
+.title {
+  margin: 12px 0 0;
+  font-family: 'Times New Roman', serif;
+  font-weight: 400;
+  font-size: clamp(20px, 3.2vw, 36px);
+}
+
+.title em {
+  color: #b5294e;
+}
+
+.text {
+  max-width: 460px;
+  margin: 18px 0 40px;
+  font-size: 15px;
+  line-height: 1.8;
+  color: #8a7f84;
+}
+
+.actions {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.primary,
+.secondary {
+  padding: 16px 38px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-decoration: none;
+  transition: background 0.25s ease, transform 0.25s ease, border-color 0.25s ease;
+}
+
+.primary {
+  background: #5a0f24;
+  color: #fff;
+  clip-path: polygon(8% 0, 100% 0, 92% 100%, 0 100%);
+}
+
+.primary:hover {
+  background: #8b1a3a;
+  transform: translateY(-3px);
+}
+
+.secondary {
+  color: #fff;
+  border: 1px solid #8b1a3a;
+}
+
+.secondary:hover {
+  background: rgba(139, 26, 58, 0.25);
+  transform: translateY(-3px);
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .wrapper {
+    padding: 20px;
+  }
+
+  .text {
+    margin-bottom: 32px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .wrapper {
+    padding: 16px;
+  }
+
+  .eyebrow {
+    font-size: 11px;
+    letter-spacing: 0.3em;
+  }
+
+  .text {
+    font-size: 14px;
+    margin-bottom: 28px;
+  }
+
+  .actions {
+    flex-direction: column;
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .primary,
+  .secondary {
+    width: 100%;
+    text-align: center;
+    padding: 15px 20px;
+    box-sizing: border-box;
+  }
+}
+
+/* Short screens (landscape phones) */
+@media (max-height: 520px) {
+  .code {
+    font-size: 80px;
+  }
+
+  .text {
+    margin: 10px 0 20px;
+  }
+}
